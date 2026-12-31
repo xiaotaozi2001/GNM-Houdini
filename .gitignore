@@ -38,6 +38,12 @@ Thumbs.db
 *.npy
 *.npz
 !/demo/capture.npz
+!/demo/演示/GNM_Adjustable.hip
+!/demo/演示/GNM_Stabilized.hip
+!/demo/演示/GNM_Comparison.mp4
+!/demo/演示/GNM_Strength.mp4
+!/demo/演示/capture.npz
+!/demo/演示/head/rig.npz
 
 # 项目内部资料
 /PRD.md

@@ -2,6 +2,23 @@
 
 在 Houdini 中选择视频、框选要跟踪的人脸，用 [Google GNM](https://github.com/google/GNM) 提取表情和头部动作，再用 Houdini 关键帧编辑眨眼、嘴角、下颌和视线。视频处理在本机完成，生成的捕捉参数可以在不同 GNM 角色之间复用。
 
+## 演示视频
+
+![GNM 面捕防抖对比，左侧为原始捕捉，右侧为防抖效果](demo/演示/GNM_Comparison.gif)
+
+[下载 MP4 演示视频](https://github.com/xiaotaozi2001/GNM-Houdini/raw/refs/heads/main/demo/%E6%BC%94%E7%A4%BA/GNM_Comparison.mp4)
+
+<details>
+<summary>查看 100% 和 50% 防抖强度对比</summary>
+
+![左侧为 100% 防抖，右侧为 50% 防抖](demo/演示/GNM_Strength.gif)
+
+[下载 MP4 防抖强度对比视频](https://github.com/xiaotaozi2001/GNM-Houdini/raw/refs/heads/main/demo/%E6%BC%94%E7%A4%BA/GNM_Strength.mp4)
+
+</details>
+
+[下载项目 ZIP](https://github.com/xiaotaozi2001/GNM-Houdini/archive/refs/heads/main.zip) 并解压，在 Houdini 中打开[演示目录](demo/演示/)里的 `GNM_Adjustable.hip`。选中 `/obj/gnm_face`，在 **GNM Face** 页拖动「防抖强度 (%)」。`GNM_Stabilized.hip` 展示完整平滑效果。两个场景共用 `head/rig.npz`，请保留目录结构。动画共 137 帧，24 FPS。
+
 ## 快速开始
 
 已验证环境为 Windows、PowerShell 7、Python 3.12、[uv](https://docs.astral.sh/uv/) 和 Houdini 22.0.508 商业版。使用视频解码和测试工具时请将 FFmpeg 与 FFprobe 加入 PATH。下列命令从仓库根目录运行。
