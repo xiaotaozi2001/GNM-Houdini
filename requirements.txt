@@ -1,0 +1,13 @@
+# Google GNM 及其 predict 依赖由 setup.ps1 从固定版本的源码安装。
+numpy==2.4.4
+tensorflow==2.22.1
+ai-edge-litert==2.5.0
+backports.strenum==1.2.8
+av==19.1.0
+opencv-python==5.1.0.95
+jax==0.12.2
+jaxlib==0.12.2
+optax==0.2.9
+scipy==1.18.1
+pytest==9.2.0
+requests==2.34.2

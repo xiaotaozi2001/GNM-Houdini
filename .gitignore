@@ -1,0 +1,44 @@
+# 本地开发环境与缓存
+.agent_tmp/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.env
+.env.*
+*.log
+*.partial
+*.zip
+Thumbs.db
+
+# 用户素材、模型和面捕结果
+/shots/
+/models/
+/outputs/
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.png
+*.jpg
+*.jpeg
+*.exr
+*.wav
+*.hip*
+*.hda*
+*.abc
+*.fbx
+*.bgeo*
+*.tflite
+*.npy
+*.npz
+!/demo/capture.npz
+
+# 项目内部资料
+/PRD.md
+/GNM视频面捕与Houdini编辑调研.md
